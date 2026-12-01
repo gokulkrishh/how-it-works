@@ -235,7 +235,7 @@ JSON.stringify() method is powerful feature in javascript. Most of us would have
 
 Post your comments below if you have any questions. If you liked the post share it.
 
-[Follow me](https://twitter.com/gokul_i) on twitter for more web related things. See ya in next post ;)
+[Follow me](https://x.com/gokulkrishh) on twitter for more web related things. See ya in next post ;)
 
 #### References
 
