@@ -232,7 +232,7 @@ Post a comment below if you have any questions. If you like the post share it.
 
 Thanks for reading till the end :)
 
-Follow me on [twitter](https://twitter.com/gokul_i) for more web related things.
+Follow me on [twitter](https://x.com/gokulkrishh) for more web related things.
 
 #### References:
 

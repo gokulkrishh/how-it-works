@@ -62,7 +62,7 @@ function SEO(props) {
         },
         {
           name: `twitter:site`,
-          content: `@gokul_i`,
+          content: `@gokulkrishh`,
         },
         {
           name: `twitter:title`,
